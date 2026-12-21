@@ -1,43 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Profile</title>
-    
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f1e8">
+  <title>Samuel Chidera Ihekuna — Personal Profile</title>
+  <meta name="description" content="Samuel Chidera Ihekuna — based in Abuja, Nigeria. Learning web design and coding, interested in technology, video games and film.">
+  <meta property="og:title" content="Samuel Chidera Ihekuna — Personal Profile">
+  <meta property="og:description" content="Based in Abuja, Nigeria. Learning web design and coding, interested in technology, video games and film.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="assets/portrait.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314120e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f1e8' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Main heading -->
-    <h1>hello</h1>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Back to top">
+      <span class="wordmark-mark" aria-hidden="true">S</span>
+      <span class="wordmark-text">Samuel Ihekuna</span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#interests">Interests</a>
+      <a href="#now">Right now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <!-- Short introduction -->
-    <p>
-       my name is Samuel Chidera Ihekunа. I am based in Abuja, Nigeria. I am interested in technology and I enjoy playing video games in my free time. I also like watching movies and learning new things. I am currently learning web design and coding.
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Personal profile · Abuja, Nigeria</p>
+        <h1 id="hero-title">Samuel<br>Chidera<br><em>Ihekuna</em></h1>
+        <p class="lead">
+          I'm a student and an aspiring web developer. I spend my free time playing
+          video games, watching films, and taking apart how the web works — then
+          building small things to find out whether I understood it.
+        </p>
+        <ul class="chips" aria-label="Interests at a glance">
+          <li>Technology</li>
+          <li>Video games</li>
+          <li>Movies</li>
+          <li>Web design</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://www.tiktok.com/@bigscripture" target="_blank" rel="noopener noreferrer">
+            Find me on TikTok
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-ghost" href="#now">What I'm learning</a>
+        </div>
+      </div>
 
-    </p>
+      <figure class="hero-portrait">
+        <div class="portrait-frame">
+          <img src="assets/portrait.jpg" alt="Portrait of Samuel Chidera Ihekuna" width="640" height="800">
+        </div>
+        <figcaption>
+          <span class="caption-rule" aria-hidden="true"></span>
+          <span>Abuja, Nigeria · <time id="local-time" datetime="">—</time></span>
+        </figcaption>
+      </figure>
+    </section>
 
-    <!-- My three interests -->
-    <h2>My Interests</h2>
+    <section class="section" id="interests" aria-labelledby="interests-title">
+      <div class="section-head">
+        <p class="eyebrow">Three things I keep coming back to</p>
+        <h2 id="interests-title">My interests</h2>
+      </div>
+      <div class="interest-grid">
+        <article class="interest reveal">
+          <span class="interest-index" aria-hidden="true">01</span>
+          <h3>Video games</h3>
+          <p>
+            The first place I noticed design. A good game teaches you its rules
+            without a manual — that idea shapes how I want interfaces to behave.
+          </p>
+        </article>
+        <article class="interest reveal">
+          <span class="interest-index" aria-hidden="true">02</span>
+          <h3>Technology</h3>
+          <p>
+            I like understanding how things are put together, from phones and
+            laptops to the websites I use every day. Curiosity usually wins.
+          </p>
+        </article>
+        <article class="interest reveal">
+          <span class="interest-index" aria-hidden="true">03</span>
+          <h3>Watching movies</h3>
+          <p>
+            Stories, pacing, colour, sound. Films are the easiest way to see how
+            mood is built — and a good reminder that restraint usually reads better.
+          </p>
+        </article>
+      </div>
+    </section>
 
-    <ol type="I">
-        <li>Playing Video Games</li>
-        <li>Technology</li>
-        <li>Watching Movies</li>
-    </ol>
+    <section class="section section-split" id="now" aria-labelledby="now-title">
+      <div class="section-head">
+        <p class="eyebrow">Currently</p>
+        <h2 id="now-title">Learning by building</h2>
+        <p class="section-note">
+          I'm teaching myself web design and coding. Everything I know has come
+          from building something small, breaking it, and fixing it.
+        </p>
+      </div>
+      <div class="now-panel reveal">
+        <ul class="now-list">
+          <li>
+            <span class="now-label">HTML &amp; CSS</span>
+            <span class="now-detail">Structure, layout and responsive design</span>
+          </li>
+          <li>
+            <span class="now-label">JavaScript</span>
+            <span class="now-detail">Making pages respond to people</span>
+          </li>
+          <li>
+            <span class="now-label">Git &amp; GitHub</span>
+            <span class="now-detail">Keeping work tidy and shareable</span>
+          </li>
+        </ul>
+        <p class="now-footnote">
+          This page is one of those small things — a first assignment, rebuilt
+          properly.
+        </p>
+      </div>
+    </section>
 
-    <!-- Useful link -->
-    <h2>here is my link to my social media</h2>
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner reveal">
+        <p class="eyebrow">Say hello</p>
+        <h2 id="contact-title">I'm always up for a conversation about the web.</h2>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:samuelchideraihekuna@gmail.com">Email me</a>
+          <a class="button button-ghost" href="https://github.com/Dev-scripture" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="button button-ghost" href="https://www.tiktok.com/@bigscripture" target="_blank" rel="noopener noreferrer">TikTok ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <a href="https://www.tiktok.com/@bigscripture?_r=1&_t=ZS-99zNGZqdbwv">Visit TikTok</a>
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Samuel Chidera Ihekuna</p>
+    <p class="footer-note">Built with hand-written HTML and CSS.</p>
+  </footer>
 
-    <!-- My image -->
-    <h2>My Image</h2>
-
-     <img src="BIG SCRIPTURE.jpg" alt="A photo of me" width="300">
-
+  <script src="script.js" defer></script>
 </body>
 </html>
